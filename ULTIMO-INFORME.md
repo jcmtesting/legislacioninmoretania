@@ -1,4 +1,4 @@
-# 📅 MONITOR LEGISLATIVO INMOBILIARIO — 28 de noviembre de 2026
+# 📅 MONITOR LEGISLATIVO INMOBILIARIO — 2 de diciembre de 2026
 
 > Fuente primaria: **API oficial del BOE** (datos abiertos). Cobertura verificada de forma determinista.
 
@@ -22,6 +22,10 @@ _Sin novedades en materia inmobiliaria (verificado en el sumario del BOE)._
 ## 🏙️ COMUNIDAD DE MADRID
 
 _Sin novedades en materia inmobiliaria (verificado en el sumario del BOE)._
+
+## ℹ️ Días sin BOE en el periodo
+
+No se publicó BOE (festivo o domingo): 02/12.
 
 ---
 
