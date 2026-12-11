@@ -1,25 +1,32 @@
-# 📅 MONITOR LEGISLATIVO INMOBILIARIO — 10 de diciembre de 2026
+# 📅 MONITOR LEGISLATIVO INMOBILIARIO — 11 de diciembre de 2026
 
 > Fuente primaria: **API oficial del BOE** (datos abiertos). Cobertura verificada de forma determinista.
 
 
 ## 🏛️ NORMATIVA ESTATAL
 
-▸ **Resolución de 1 de diciembre de 2026, del Banco de España, por la que se publican los índices y tipos de referencia aplicables para el cálculo del valor de mercado en la compensación por riesgo de tipo de interés de los préstamos hipotecarios, así como para el cálculo del diferencial que se ha de aplicar para la obtención del valor de mercado de los préstamos o créditos que se cancelan anticipadamente.**
-  • Referencia: BOE-A-2026-26001
-  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26001
+▸ **Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se publica el Convenio entre la Dirección General del Catastro y el Fondo Español de Garantía Agraria, O.A., para el intercambio de información relativa a parcelas agrícolas y explotaciones agrícolas, ganaderas y de la producción agraria.**
+  • Referencia: BOE-A-2026-26092
+  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26092
 
 
 ## 🏠 MINISTERIO DE VIVIENDA Y AGENDA URBANA (MIVAU)
 
-▸ **Resolución de 1 de diciembre de 2026, de la Dirección General de Vivienda y Suelo, por la que se publica el Convenio con el Ayuntamiento de Alcorcón y CASA 47 Entidad Pública Empresarial, para destinar a vivienda de alquiler asequible cuatro parcelas sitas en el sector «Retamar de la Huerta» del Plan General de Ordenación Urbana de Alcorcón.**
-  • Referencia: BOE-A-2026-25991
-  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25991
+▸ **Anuncio de licitación de: Consejo Rector de CASA 47 Entidad Pública Empresarial. Objeto: Servicios de gestión del arrendamiento de las viviendas del Parque de Alquiler Asequible y gestión de acompañamientos. Expediente: 133248.**
+  • Referencia: BOE-B-2026-40543
+  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40543
 
 
 ## ⚖️ RESOLUCIONES DGSJFP
 
-_Sin novedades en materia inmobiliaria (verificado en el sumario del BOE)._
+▸ **Resolución de 4 de diciembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, por la que se resuelve el concurso ordinario n.º 326 para la provisión de Registros de la Propiedad, Mercantiles y de Bienes Muebles vacantes, convocado por Resolución de 6 de noviembre de 2026, y se dispone su comunicación a las comunidades autónomas para que se proceda a los nombramientos.**
+  • Referencia: BOE-A-2026-26023
+  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26023
+
+▸ **Resolución de 30 de noviembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, por la que se declara en situación de excedencia por incompatibilidad con el cargo de registrador, al notario de Santa Cruz de La Palma don Alberto Blanco Pulleiro.**
+  • Referencia: BOE-A-2026-26026
+  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26026
+
 
 ## 🏘️ CASTILLA-LA MANCHA
 
