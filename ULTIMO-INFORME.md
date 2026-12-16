@@ -1,14 +1,11 @@
-# 📅 MONITOR LEGISLATIVO INMOBILIARIO — 12 de diciembre de 2026
+# 📅 MONITOR LEGISLATIVO INMOBILIARIO — 16 de diciembre de 2026
 
 > Fuente primaria: **API oficial del BOE** (datos abiertos). Cobertura verificada de forma determinista.
 
 
 ## 🏛️ NORMATIVA ESTATAL
 
-▸ **Real Decreto 1092/2026, de 10 de diciembre, por el que se modifica el Real Decreto 1427/1989, de 17 de noviembre, por el que se aprueba el Arancel de los Registradores de la Propiedad.**
-  • Referencia: BOE-A-2026-26109
-  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26109
-
+_Sin novedades en materia inmobiliaria (verificado en el sumario del BOE)._
 
 ## 🏠 MINISTERIO DE VIVIENDA Y AGENDA URBANA (MIVAU)
 
@@ -25,6 +22,10 @@ _Sin novedades en materia inmobiliaria (verificado en el sumario del BOE)._
 ## 🏙️ COMUNIDAD DE MADRID
 
 _Sin novedades en materia inmobiliaria (verificado en el sumario del BOE)._
+
+## ℹ️ Días sin BOE en el periodo
+
+No se publicó BOE (festivo o domingo): 16/12.
 
 ---
 
