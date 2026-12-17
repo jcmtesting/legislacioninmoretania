@@ -1,32 +1,38 @@
-# 📅 MONITOR LEGISLATIVO INMOBILIARIO — 16 de diciembre de 2026
+# 📅 MONITOR LEGISLATIVO INMOBILIARIO — 17 de diciembre de 2026
 
 > Fuente primaria: **API oficial del BOE** (datos abiertos). Cobertura verificada de forma determinista.
 
 
 ## 🏛️ NORMATIVA ESTATAL
 
-▸ **Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se publica el Convenio entre la Agencia Estatal Agencia Española de Cooperación Internacional para el Desarrollo y la Sociedad Mercantil Estatal de Acción Cultural, SA, para la organización de la exposición: Antoni Tàpies. La pintura y el vacío con motivo de la clausura del año dual España-India 2026.**
-  • Referencia: BOE-A-2026-26406
-  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26406
-
+_Sin novedades en materia inmobiliaria (verificado en el sumario del BOE)._
 
 ## 🏠 MINISTERIO DE VIVIENDA Y AGENDA URBANA (MIVAU)
 
-▸ **Extracto de la Resolución de 26 de noviembre de 2026, de la Secretaría de Estado de Vivienda y Agenda Urbana, por la que se convocan ayudas para actividades de impulso de la construcción industrializada de la vivienda en régimen de concurrencia competitiva correspondientes al año 2027.**
-  • Referencia: BOE-B-2026-41244
-  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41244
+▸ **Resolución de 30 de noviembre de 2026, de la Dirección General de Agenda Urbana y Arquitectura, por la que se publica la Adenda de modificación del Convenio con la Comunidad Autónoma de Andalucía, para la ejecución de las actuaciones incluidas en el Programa de Impulso a la Rehabilitación de Edificios Públicos, dentro del Plan de Recuperación, Transformación y Resiliencia y con cargo a los fondos «Next Generation».**
+  • Referencia: BOE-A-2026-26463
+  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26463
 
-▸ **Extracto de la Resolución de 26 de noviembre de 2026, de la Secretaría de Estado de Vivienda y Agenda Urbana, por la que se convocan ayudas para actividades de impulso de la construcción industrializada de la vivienda en régimen de concurrencia competitiva correspondientes al año 2027.**
-  • Referencia: BOE-B-2026-41245
-  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41245
+▸ **Resolución de 9 de diciembre de 2026, de la Dirección General de Vivienda y Suelo, por la que se publica el Convenio con la Comunidad Autónoma de Andalucía, para la ejecución del Plan Estatal de Vivienda 2026-2030.**
+  • Referencia: BOE-A-2026-26464
+  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26464
+
+▸ **Resolución de 30 de noviembre de 2026, de la Dirección General de Agenda Urbana y Arquitectura, por la que se publica la Adenda de modificación del Convenio con la Comunidad Autónoma de Cataluña, para la ejecución de las actuaciones incluidas en el Programa de Impulso a la Rehabilitación de Edificios Públicos, dentro del Plan de Recuperación, Transformación y Resiliencia y con cargo a los fondos «Next Generation».**
+  • Referencia: BOE-A-2026-26465
+  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26465
+
+▸ **Resolución de 30 de noviembre de 2026, de la Dirección General de Agenda Urbana y Arquitectura, por la que se publica la Adenda de modificación del Convenio con la Comunidad Autónoma de Extremadura, para la ejecución de las actuaciones incluidas en el Programa de Impulso a la Rehabilitación de Edificios Públicos, dentro del Plan de Recuperación, Transformación y Resiliencia y con cargo a los fondos «Next Generation».**
+  • Referencia: BOE-A-2026-26466
+  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26466
+
+▸ **Resolución de 9 de diciembre de 2026, de la Dirección General de Vivienda y Suelo, por la que se publica el Convenio con la Comunidad de Madrid, para la ejecución del Plan Estatal de Vivienda 2026-2030.**
+  • Referencia: BOE-A-2026-26467
+  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26467
 
 
 ## ⚖️ RESOLUCIONES DGSJFP
 
-▸ **Resolución de 9 de diciembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, por la que se nombra Notario Archivero de Protocolos del Distrito Notarial de Marbella, al notario con residencia en dicha localidad don Jesús María Sanza Amurrio.**
-  • Referencia: BOE-A-2026-26376
-  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26376
-
+_Sin novedades en materia inmobiliaria (verificado en el sumario del BOE)._
 
 ## 🏘️ CASTILLA-LA MANCHA
 
@@ -34,10 +40,7 @@ _Sin novedades en materia inmobiliaria (verificado en el sumario del BOE)._
 
 ## 🏙️ COMUNIDAD DE MADRID
 
-▸ **Renovación del Acuerdo Administrativo entre la Secretaría de Estado de Vivienda y Agenda Urbana y el Programa de las Naciones Unidas para los asentamientos humanos, hecho en Nairobi y Madrid el 14 y 19 de octubre de 2026.**
-  • Referencia: BOE-A-2026-26374
-  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26374
-
+_Sin novedades en materia inmobiliaria (verificado en el sumario del BOE)._
 
 ---
 
