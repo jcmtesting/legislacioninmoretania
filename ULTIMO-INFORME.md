@@ -1,38 +1,73 @@
-# 📅 MONITOR LEGISLATIVO INMOBILIARIO — 17 de diciembre de 2026
+# 📅 MONITOR LEGISLATIVO INMOBILIARIO — 18 de diciembre de 2026
 
 > Fuente primaria: **API oficial del BOE** (datos abiertos). Cobertura verificada de forma determinista.
 
 
 ## 🏛️ NORMATIVA ESTATAL
 
-_Sin novedades en materia inmobiliaria (verificado en el sumario del BOE)._
+▸ **Resolución de 17 de diciembre de 2026, del Banco de España, por la que se publican determinados tipos de interés oficiales de referencia del mercado hipotecario.**
+  • Referencia: BOE-A-2026-26571
+  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26571
+
 
 ## 🏠 MINISTERIO DE VIVIENDA Y AGENDA URBANA (MIVAU)
 
-▸ **Resolución de 30 de noviembre de 2026, de la Dirección General de Agenda Urbana y Arquitectura, por la que se publica la Adenda de modificación del Convenio con la Comunidad Autónoma de Andalucía, para la ejecución de las actuaciones incluidas en el Programa de Impulso a la Rehabilitación de Edificios Públicos, dentro del Plan de Recuperación, Transformación y Resiliencia y con cargo a los fondos «Next Generation».**
-  • Referencia: BOE-A-2026-26463
-  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26463
-
-▸ **Resolución de 9 de diciembre de 2026, de la Dirección General de Vivienda y Suelo, por la que se publica el Convenio con la Comunidad Autónoma de Andalucía, para la ejecución del Plan Estatal de Vivienda 2026-2030.**
-  • Referencia: BOE-A-2026-26464
-  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26464
-
-▸ **Resolución de 30 de noviembre de 2026, de la Dirección General de Agenda Urbana y Arquitectura, por la que se publica la Adenda de modificación del Convenio con la Comunidad Autónoma de Cataluña, para la ejecución de las actuaciones incluidas en el Programa de Impulso a la Rehabilitación de Edificios Públicos, dentro del Plan de Recuperación, Transformación y Resiliencia y con cargo a los fondos «Next Generation».**
-  • Referencia: BOE-A-2026-26465
-  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26465
-
-▸ **Resolución de 30 de noviembre de 2026, de la Dirección General de Agenda Urbana y Arquitectura, por la que se publica la Adenda de modificación del Convenio con la Comunidad Autónoma de Extremadura, para la ejecución de las actuaciones incluidas en el Programa de Impulso a la Rehabilitación de Edificios Públicos, dentro del Plan de Recuperación, Transformación y Resiliencia y con cargo a los fondos «Next Generation».**
-  • Referencia: BOE-A-2026-26466
-  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26466
-
-▸ **Resolución de 9 de diciembre de 2026, de la Dirección General de Vivienda y Suelo, por la que se publica el Convenio con la Comunidad de Madrid, para la ejecución del Plan Estatal de Vivienda 2026-2030.**
-  • Referencia: BOE-A-2026-26467
-  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26467
-
+_Sin novedades en materia inmobiliaria (verificado en el sumario del BOE)._
 
 ## ⚖️ RESOLUCIONES DGSJFP
 
-_Sin novedades en materia inmobiliaria (verificado en el sumario del BOE)._
+▸ **Resolución de 1 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de Elche n.º 2, por la que se suspende la inmatriculación de una finca.**
+  • Referencia: BOE-A-2026-26533
+  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26533
+
+▸ **Resolución de 1 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la nota de calificación de la registradora de la propiedad de Jaén n.º 2, por la que se suspende la inmatriculación y adjudicación de herencia de dos fincas rústicas.**
+  • Referencia: BOE-A-2026-26535
+  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26535
+
+▸ **Resolución de 1 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la nota de calificación del registrador de la propiedad de Eivissa n.º 4, por la que se suspende la calificación de una escritura de pacto sucesorio, con petición de inicio de un expediente del artículo 199 de la Ley Hipotecaria, por no acreditarse el pago del Impuesto sobre el Incremento de Valor de los Inmuebles de Naturaleza Urbana.**
+  • Referencia: BOE-A-2026-26536
+  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26536
+
+▸ **Resolución de 2 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la nota de calificación del registrador de la propiedad de Ciutadella de Menorca, por la que se suspende la inscripción de una escritura de préstamo hipotecario.**
+  • Referencia: BOE-A-2026-26537
+  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26537
+
+▸ **Resolución de 2 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la nota de calificación de la registradora de la propiedad de Madrid n.º 40, por la que se suspende la calificación y despacho de un mandamiento de cancelación de cargas expedido en procedimiento del concurso por encontrarse pendiente de despacho un título previamente presentado.**
+  • Referencia: BOE-A-2026-26539
+  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26539
+
+▸ **Resolución de 3 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la nota de calificación de la registradora de la propiedad de Madrid n.º 53, por la que se suspende la inscripción de la agrupación de dos locales comerciales y su incorporación a un edificio en régimen de propiedad horizontal única, de hecho, pero que registralmente está configurado como dos propiedades horizontales distintas.**
+  • Referencia: BOE-A-2026-26540
+  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26540
+
+▸ **Resolución de 3 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la nota de calificación negativa emitida por el registrador de la propiedad de Lepe, por la que se deniega la inscripción de la georreferenciación de origen catastral de una finca, por haberse presentado alegaciones por parte del Ayuntamiento del lugar en que radica la finca.**
+  • Referencia: BOE-A-2026-26541
+  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26541
+
+▸ **Resolución de 4 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación de la registradora de la propiedad de San Bartolomé de Tirajana n.º 1, por la que se deniega la práctica de un asiento de presentación.**
+  • Referencia: BOE-A-2026-26542
+  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26542
+
+▸ **Resolución de 4 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.**
+  • Referencia: BOE-A-2026-26543
+  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26543
+
+▸ **Resolución de 4 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.**
+  • Referencia: BOE-A-2026-26544
+  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26544
+
+▸ **Resolución de 4 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.**
+  • Referencia: BOE-A-2026-26545
+  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26545
+
+▸ **Resolución de 4 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.**
+  • Referencia: BOE-A-2026-26546
+  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26546
+
+▸ **Resolución de 4 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.**
+  • Referencia: BOE-A-2026-26547
+  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26547
+
 
 ## 🏘️ CASTILLA-LA MANCHA
 
