@@ -1,14 +1,11 @@
-# 📅 MONITOR LEGISLATIVO INMOBILIARIO — 18 de diciembre de 2026
+# 📅 MONITOR LEGISLATIVO INMOBILIARIO — 19 de diciembre de 2026
 
 > Fuente primaria: **API oficial del BOE** (datos abiertos). Cobertura verificada de forma determinista.
 
 
 ## 🏛️ NORMATIVA ESTATAL
 
-▸ **Resolución de 17 de diciembre de 2026, del Banco de España, por la que se publican determinados tipos de interés oficiales de referencia del mercado hipotecario.**
-  • Referencia: BOE-A-2026-26571
-  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26571
-
+_Sin novedades en materia inmobiliaria (verificado en el sumario del BOE)._
 
 ## 🏠 MINISTERIO DE VIVIENDA Y AGENDA URBANA (MIVAU)
 
@@ -16,57 +13,37 @@ _Sin novedades en materia inmobiliaria (verificado en el sumario del BOE)._
 
 ## ⚖️ RESOLUCIONES DGSJFP
 
-▸ **Resolución de 1 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de Elche n.º 2, por la que se suspende la inmatriculación de una finca.**
-  • Referencia: BOE-A-2026-26533
-  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26533
+▸ **Resolución de 3 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación de la registradora de la propiedad de Fuenlabrada n.º 3, por la que se suspende la cancelación de una anotación preventiva en virtud de sentencia judicial.**
+  • Referencia: BOE-A-2026-26632
+  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26632
 
-▸ **Resolución de 1 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la nota de calificación de la registradora de la propiedad de Jaén n.º 2, por la que se suspende la inmatriculación y adjudicación de herencia de dos fincas rústicas.**
-  • Referencia: BOE-A-2026-26535
-  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26535
+▸ **Resolución de 3 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la nota de calificación de la registradora de la propiedad de Alcudia, por la que se suspende la inscripción de un cambio de uso.**
+  • Referencia: BOE-A-2026-26633
+  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26633
 
-▸ **Resolución de 1 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la nota de calificación del registrador de la propiedad de Eivissa n.º 4, por la que se suspende la calificación de una escritura de pacto sucesorio, con petición de inicio de un expediente del artículo 199 de la Ley Hipotecaria, por no acreditarse el pago del Impuesto sobre el Incremento de Valor de los Inmuebles de Naturaleza Urbana.**
-  • Referencia: BOE-A-2026-26536
-  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26536
-
-▸ **Resolución de 2 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la nota de calificación del registrador de la propiedad de Ciutadella de Menorca, por la que se suspende la inscripción de una escritura de préstamo hipotecario.**
-  • Referencia: BOE-A-2026-26537
-  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26537
-
-▸ **Resolución de 2 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la nota de calificación de la registradora de la propiedad de Madrid n.º 40, por la que se suspende la calificación y despacho de un mandamiento de cancelación de cargas expedido en procedimiento del concurso por encontrarse pendiente de despacho un título previamente presentado.**
-  • Referencia: BOE-A-2026-26539
-  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26539
-
-▸ **Resolución de 3 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la nota de calificación de la registradora de la propiedad de Madrid n.º 53, por la que se suspende la inscripción de la agrupación de dos locales comerciales y su incorporación a un edificio en régimen de propiedad horizontal única, de hecho, pero que registralmente está configurado como dos propiedades horizontales distintas.**
-  • Referencia: BOE-A-2026-26540
-  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26540
-
-▸ **Resolución de 3 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la nota de calificación negativa emitida por el registrador de la propiedad de Lepe, por la que se deniega la inscripción de la georreferenciación de origen catastral de una finca, por haberse presentado alegaciones por parte del Ayuntamiento del lugar en que radica la finca.**
-  • Referencia: BOE-A-2026-26541
-  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26541
-
-▸ **Resolución de 4 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación de la registradora de la propiedad de San Bartolomé de Tirajana n.º 1, por la que se deniega la práctica de un asiento de presentación.**
-  • Referencia: BOE-A-2026-26542
-  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26542
+▸ **Resolución de 3 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la nota de calificación negativa emitida por el registrador de la propiedad de Almoradí a inscribir una obra nueva declarada por antigüedad sobre finca constando la referencia catastral de la parcela cuya correspondencia se afirma incorporada en el folio real de finca distinta.**
+  • Referencia: BOE-A-2026-26634
+  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26634
 
 ▸ **Resolución de 4 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.**
-  • Referencia: BOE-A-2026-26543
-  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26543
+  • Referencia: BOE-A-2026-26635
+  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26635
 
 ▸ **Resolución de 4 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.**
-  • Referencia: BOE-A-2026-26544
-  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26544
+  • Referencia: BOE-A-2026-26636
+  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26636
 
 ▸ **Resolución de 4 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.**
-  • Referencia: BOE-A-2026-26545
-  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26545
+  • Referencia: BOE-A-2026-26637
+  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26637
+
+▸ **Resolución de 4 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana número 2, por la que se deniega la práctica de un asiento de presentación.**
+  • Referencia: BOE-A-2026-26638
+  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26638
 
 ▸ **Resolución de 4 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.**
-  • Referencia: BOE-A-2026-26546
-  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26546
-
-▸ **Resolución de 4 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.**
-  • Referencia: BOE-A-2026-26547
-  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26547
+  • Referencia: BOE-A-2026-26639
+  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26639
 
 
 ## 🏘️ CASTILLA-LA MANCHA
@@ -75,7 +52,10 @@ _Sin novedades en materia inmobiliaria (verificado en el sumario del BOE)._
 
 ## 🏙️ COMUNIDAD DE MADRID
 
-_Sin novedades en materia inmobiliaria (verificado en el sumario del BOE)._
+▸ **Ley 6/2026, de 7 de octubre, por la que se modifica la Ley 12/1997, de 4 de junio, Reguladora de las Actuaciones Inspectoras y de la Potestad Sancionadora en Materia de Depósito de Fianzas de Arrendamiento de la Comunidad de Madrid.**
+  • Referencia: BOE-A-2026-26580
+  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26580
+
 
 ---
 
