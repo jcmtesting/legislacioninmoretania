@@ -1,4 +1,4 @@
-# 📅 MONITOR LEGISLATIVO INMOBILIARIO — 22 de diciembre de 2026
+# 📅 MONITOR LEGISLATIVO INMOBILIARIO — 23 de diciembre de 2026
 
 > Fuente primaria: **API oficial del BOE** (datos abiertos). Cobertura verificada de forma determinista.
 
@@ -9,10 +9,7 @@ _Sin novedades en materia inmobiliaria (verificado en el sumario del BOE)._
 
 ## 🏠 MINISTERIO DE VIVIENDA Y AGENDA URBANA (MIVAU)
 
-▸ **Resolución de 14 de diciembre de 2026, de la Dirección General de Vivienda y Suelo, por la que se publica el Convenio con la Junta de Extremadura, para el desarrollo del Sistema de Información Urbana.**
-  • Referencia: BOE-A-2026-26906
-  • Enlace: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26906
-
+_Sin novedades en materia inmobiliaria (verificado en el sumario del BOE)._
 
 ## ⚖️ RESOLUCIONES DGSJFP
 
